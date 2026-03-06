@@ -17,4 +17,4 @@ o menu mobile não abre e o formulário recarrega a página...
 
 6. [x] Criar um componente de apresentação de imagens em formato rotativo (Slider)
 
-# Tarefa finalizada
+# Tarefa finalizada com sucesso
